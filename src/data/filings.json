@@ -1,0 +1,202 @@
+{
+  "disclaimer": "Fictional demonstration data. Not an MCA record.",
+  "company": {
+    "name": "Nexora Technologies Private Limited",
+    "cin": "U72900TN2018PTC123456",
+    "industry": "IT Services and Technology Solutions",
+    "incorporationDate": "2018-06-12",
+    "status": "Active"
+  },
+  "currency": "INR lakh",
+  "filings": [
+    {
+      "id": "F01",
+      "financialYear": "2019-20",
+      "formType": "AOC-4",
+      "filingDate": "2020-10-20",
+      "status": "Approved",
+      "srn": "DEMO00001",
+      "description": "Annual financial statements",
+      "financials": {
+        "revenue": 420,
+        "totalExpenses": 382,
+        "profitBeforeTax": 38,
+        "profitAfterTax": 28
+      }
+    },
+    {
+      "id": "F02",
+      "financialYear": "2019-20",
+      "formType": "MGT-7",
+      "filingDate": "2020-11-18",
+      "status": "Approved",
+      "srn": "DEMO00002",
+      "description": "Annual return"
+    },
+    {
+      "id": "F03",
+      "financialYear": "2020-21",
+      "formType": "AOC-4",
+      "filingDate": "2021-01-15",
+      "status": "Approved",
+      "srn": "DEMO00003",
+      "description": "Annual financial statements",
+      "financials": {
+        "revenue": 465,
+        "totalExpenses": 418,
+        "profitBeforeTax": 47,
+        "profitAfterTax": 35
+      }
+    },
+    {
+      "id": "F04",
+      "financialYear": "2020-21",
+      "formType": "MGT-7",
+      "filingDate": "2021-11-22",
+      "status": "Approved",
+      "srn": "DEMO00004",
+      "description": "Annual return"
+    },
+    {
+      "id": "F05",
+      "financialYear": "2022-23",
+      "formType": "AOC-4",
+      "filingDate": "2023-10-18",
+      "status": "Approved",
+      "srn": "DEMO00005",
+      "description": "Annual financial statements",
+      "financials": {
+        "revenue": 640,
+        "totalExpenses": 566,
+        "profitBeforeTax": 74,
+        "profitAfterTax": 55
+      }
+    },
+    {
+      "id": "F06",
+      "financialYear": "2022-23",
+      "formType": "AOC-4",
+      "filingDate": "2023-10-18",
+      "status": "Approved",
+      "srn": "DEMO00005",
+      "description": "Annual financial statements",
+      "financials": {
+        "revenue": 640,
+        "totalExpenses": 566,
+        "profitBeforeTax": 74,
+        "profitAfterTax": 55
+      }
+    },
+    {
+      "id": "F07",
+      "financialYear": "2022-23",
+      "formType": "MGT-7",
+      "filingDate": "2023-11-31",
+      "status": "Approved",
+      "srn": "DEMO00007",
+      "description": "Annual return"
+    },
+    {
+      "id": "F08",
+      "financialYear": "2023-24",
+      "formType": "AOC-4",
+      "filingDate": "2024-10-22",
+      "status": "Approved",
+      "srn": "DEMO00008",
+      "description": "Annual financial statements",
+      "financials": {
+        "revenue": 710,
+        "totalExpenses": 640,
+        "profitBeforeTax": 95,
+        "profitAfterTax": 71
+      }
+    },
+    {
+      "id": "F09",
+      "financialYear": "2023-24",
+      "formType": "MGT-7",
+      "filingDate": "2025-01-18",
+      "status": "Approved",
+      "srn": "DEMO00009",
+      "description": "Annual return"
+    },
+    {
+      "id": "F10",
+      "financialYear": "2024-25",
+      "formType": "AOC-4",
+      "filingDate": "2025-10-21",
+      "status": "Approved",
+      "srn": "DEMO00010",
+      "description": "Annual financial statements",
+      "financials": {
+        "revenue": 760,
+        "totalExpenses": 682,
+        "profitBeforeTax": 78,
+        "profitAfterTax": null
+      }
+    },
+    {
+      "id": "F11",
+      "financialYear": "2024-25",
+      "formType": "MGT-7",
+      "filingDate": "2025-11-19",
+      "status": "Approved",
+      "srn": "DEMO00011",
+      "description": "Annual return"
+    },
+    {
+      "id": "F12",
+      "financialYear": "2025-26",
+      "formType": "AOC-4",
+      "filingDate": "2026-10-20",
+      "status": "Approved",
+      "srn": "DEMO00012",
+      "description": "Annual financial statements",
+      "financials": {
+        "revenue": 1240,
+        "totalExpenses": 1085,
+        "profitBeforeTax": 155,
+        "profitAfterTax": 116
+      }
+    },
+    {
+      "id": "F13",
+      "financialYear": "2025-26",
+      "formType": "MGT-7",
+      "filingDate": "2026-11-20",
+      "status": "Approved",
+      "srn": "DEMO00013",
+      "description": "Annual return"
+    }
+  ],
+  "directorEvents": [
+    {
+      "date": "2018-06-12",
+      "name": "Ananya Raman",
+      "din": "DEMO001",
+      "action": "Appointed",
+      "description": "First director"
+    },
+    {
+      "date": "2018-06-12",
+      "name": "Vikram Iyer",
+      "din": "DEMO002",
+      "action": "Appointed",
+      "description": "First director"
+    },
+    {
+      "date": "2023-06-30",
+      "name": "Vikram Iyer",
+      "din": "DEMO002",
+      "action": "Resigned",
+      "description": "Stepped down from the board"
+    },
+    {
+      "date": "2024-02-15",
+      "name": "Meera Nair",
+      "din": "DEMO003",
+      "action": "Appointed",
+      "description": "Joined the board"
+    }
+  ]
+}
